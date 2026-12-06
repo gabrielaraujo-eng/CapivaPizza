@@ -3,6 +3,7 @@
 
 
 Projeto de criação de um site para uma pizzaria fictícia, desenvolvido em grupo durante o curso do **SENAI**. O projeto tem finalidade exclusivamente educacional e foi criado para praticar desenvolvimento web, organização de páginas, estruturação de conteúdo, regras de negócio e trabalho em equipe com Git e GitHub.
+
 ![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/CapivaPizza)
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/CapivaPizza)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/CapivaPizza)
