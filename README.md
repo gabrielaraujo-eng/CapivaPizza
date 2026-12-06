@@ -8,7 +8,6 @@ Projeto de criação de um site para uma pizzaria fictícia, desenvolvido em gru
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/CapivaPizza)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/CapivaPizza)
 ![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/CapivaPizza)
-![Link Checker](https://github.com/gabrielaraujo-eng/CapivaPizza/actions/workflows/link-checker.yml/badge.svg)
 
 ## Sobre o projeto
 
