@@ -1,6 +1,7 @@
 # Capiva-Pizza — Projeto Educacional
 
 Projeto de criação de um site para uma pizzaria fictícia, desenvolvido em grupo durante o curso do **SENAI**. O projeto tem finalidade exclusivamente educacional e foi criado para praticar desenvolvimento web, organização de páginas, estruturação de conteúdo, regras de negócio e trabalho em equipe com Git e GitHub.
+![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/CapivaPizza)
 
 ## Sobre o projeto
 
