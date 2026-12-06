@@ -177,21 +177,6 @@ VingadoresDaProgramacao/
 
 A estrutura pode ser complementada com pastas de imagens, estilos, scripts e páginas específicas conforme a evolução do projeto.
 
-## Como executar
-
-1. Clone este repositório:
-
-   ```bash
-   git clone https://github.com/gabrielaraujo-eng/VingadoresDaProgramacao.git
-   ```
-
-2. Acesse a pasta do projeto:
-
-   ```bash
-   cd VingadoresDaProgramacao
-   ```
-
-3. Abra a página inicial do site em um navegador ou utilize a extensão **Live Server** do Visual Studio Code.
 ## Versões e testes antigos
 O repositório [VingadoresDaProgramacao](https://github.com/gabrielaraujo-eng/VingadoresDaProgramacao) reúne versões antigas, protótipos e testes do site de pizzaria que antecederam o Capiva-Pizza atual. O projeto foi mantido separado como histórico do desenvolvimento.
 
